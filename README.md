@@ -1,8 +1,8 @@
-🛡️ Validador de Senhas – "Senha Absoluta"
-Um projeto em Kotlin que implementa um validador de senhas robusto, seguindo uma série de regras progressivas.
-O sistema foi criado para uso em linha de comando, guiando o usuário passo a passo até criar uma senha totalmente aprovada.
+🛡️ Validador de Senhas – "Senha Absoluta"    
+Um projeto em Kotlin que implementa um validador de senhas robusto, seguindo uma série de regras progressivas.    
+O sistema foi criado para uso em linha de comando, guiando o usuário passo a passo até criar uma senha totalmente aprovada.    
 
-✨ Funcionalidades 
+✨ Funcionalidades   
 A senha deve atender todas as regras abaixo para ser considerada válida: 
 
 Máximo de 25 caracteres   
